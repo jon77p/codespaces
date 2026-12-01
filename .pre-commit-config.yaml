@@ -25,7 +25,7 @@ repos:
       - id: trailing-whitespace
         exclude: .md
   - repo: https://github.com/python-jsonschema/check-jsonschema
-    rev: a76b92851fc9eede9f9bc4073eb55202f34eb0df # frozen: 0.39.0
+    rev: 5cd68003238a7d47422b94d96a5fa492667cc92c # frozen: 0.40.0
     hooks:
       - id: check-dependabot
       - id: check-github-actions
@@ -80,7 +80,7 @@ repos:
         args: [pre-commit]
   # Python-related hooks
   - repo: https://github.com/pycqa/pylint
-    rev: edc8e376ba4affd43bc07571bdf3a90efc281ba7 # frozen: v4.1.4
+    rev: 66f15584d893078464e0d8ceab88db0a8117e8ec # frozen: v4.1.5
     hooks:
       - id: pylint
         args: ["-rn", "-sn", "--rcfile=.github/lint/.pylintrc"]
@@ -119,7 +119,7 @@ repos:
       - id: tfsec
   # Ansible-related hooks
   - repo: https://github.com/ansible-community/ansible-lint.git
-    rev: b74fb6f73d234bf92672372cb1c10768e4018d16 # frozen: v26.11.0
+    rev: b5609548ec49df35aabb89b6cb71de8f398cd195 # frozen: v26.11.1
     hooks:
       - id: ansible-lint
         args: [-c, .ansible-lint.yml]
