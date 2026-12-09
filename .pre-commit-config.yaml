@@ -80,7 +80,7 @@ repos:
         args: [pre-commit]
   # Python-related hooks
   - repo: https://github.com/pycqa/pylint
-    rev: 66f15584d893078464e0d8ceab88db0a8117e8ec # frozen: v4.1.5
+    rev: 70b41b7a88ca64fd6d82b2617f469e19865c8fab # frozen: v4.2.0
     hooks:
       - id: pylint
         args: ["-rn", "-sn", "--rcfile=.github/lint/.pylintrc"]
@@ -126,6 +126,6 @@ repos:
         files: "^ansible/"
   # Docker-related hooks
   - repo: https://github.com/hadolint/hadolint
-    rev: 2eece55955ced00200be9729e9728cb7dacca505 # frozen: v2.15.1
+    rev: 362774a60f0f9bec4aabb7c6c367a7c40630ee00 # frozen: v2.16.1
     hooks:
       - id: hadolint-docker
